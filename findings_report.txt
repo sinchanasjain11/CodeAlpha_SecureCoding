@@ -1,0 +1,39 @@
+SECURE CODE REVIEW REPORT
+==========================
+Author: Sinchana S
+Date: 20-05-2026
+Internship: CodeAlpha Cybersecurity
+
+VULNERABILITIES FOUND:
+======================
+
+1. HARDCODED PASSWORD
+   Severity: Low
+   Problem: Password stored directly in code
+   Fix: Use password hashing with SHA256
+
+2. SQL INJECTION
+   Severity: Medium
+   Problem: User input directly in SQL query
+   Fix: Use parameterized queries
+
+3. UNSAFE SYSTEM COMMANDS
+   Severity: High
+   Problem: os.system() accepts any command
+   Fix: Whitelist allowed commands only
+
+4. WEAK ENCRYPTION
+   Severity: Medium
+   Problem: Password just reversed
+   Fix: Use SHA256 hashing
+
+5. NO INPUT VALIDATION
+   Severity: Medium
+   Problem: No check on user inputs
+   Fix: Validate all inputs
+
+CONCLUSION:
+===========
+5 vulnerabilities found and fixed.
+Secure coding is very important to
+protect applications from cyber attacks.
